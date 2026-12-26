@@ -17,7 +17,9 @@ from sqlalchemy.orm import relationship
 from sqlalchemy.types import JSON
 
 from app.database import Base
+# Inside IngestionJob:
 
+counts = Column(JSON, nullable=False, default=dict)
 
 def utc_now():
     return datetime.now(timezone.utc)
