@@ -1,0 +1,286 @@
+{
+ "snapshot_date": "2026-12-16",
+ "page": 5,
+ "page_size": 25,
+ "total_pages": 5,
+ "next_page": null,
+ "data": [
+  {
+   "member_id": "SYN-M-494165",
+   "first_name": "Alejandro",
+   "last_name": "Kowalczyk",
+   "sex": "M",
+   "birth_year": 1949,
+   "preferred_language": "es",
+   "phone": "(602) 555-0151",
+   "care_manager": "Huang J.",
+   "risk_score": 1.97,
+   "open_gaps": [
+    "CBP"
+   ],
+   "last_contact_at": "2026-12-07T16:26:00-06:00",
+   "last_contact_outcome": "voicemail",
+   "outreach_consent": "unknown",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-337029",
+   "first_name": "Elizabeth",
+   "last_name": "Gutierrez",
+   "sex": "F",
+   "birth_year": 1979,
+   "preferred_language": "en",
+   "phone": "(602) 555-0140",
+   "care_manager": "Ito M.",
+   "risk_score": 1.9,
+   "open_gaps": [
+    "EED",
+    "CBP"
+   ],
+   "last_contact_at": "2026-10-14T17:46:00Z",
+   "last_contact_outcome": "voicemail",
+   "outreach_consent": "granted",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-148407",
+   "first_name": "William",
+   "last_name": "Figueroa",
+   "sex": "M",
+   "birth_year": 1952,
+   "preferred_language": "en",
+   "phone": "(602) 555-0167",
+   "care_manager": "Farouk S.",
+   "risk_score": 3.79,
+   "open_gaps": [
+    "CBP",
+    "EED"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "outreach_consent": "revoked",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-507963",
+   "first_name": "Clifford",
+   "last_name": "Dunmore",
+   "sex": "M",
+   "birth_year": 1959,
+   "preferred_language": "en",
+   "phone": "(602) 555-0107",
+   "care_manager": "Ito M.",
+   "risk_score": 1.8,
+   "open_gaps": [
+    "CBP"
+   ],
+   "last_contact_at": "2026-12-05T18:34:00Z",
+   "last_contact_outcome": "no_answer",
+   "outreach_consent": "granted",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-855441",
+   "first_name": "Marisol",
+   "last_name": "Ellsworth",
+   "sex": "F",
+   "birth_year": 1958,
+   "preferred_language": "es",
+   "phone": "(602) 555-0179",
+   "care_manager": "Ito M.",
+   "risk_score": 1.54,
+   "open_gaps": [
+    "EED",
+    "CBP"
+   ],
+   "last_contact_at": "2026-11-29T22:16:00Z",
+   "last_contact_outcome": "voicemail",
+   "outreach_consent": "granted",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-500616",
+   "first_name": "Jonathan",
+   "last_name": "Cordova",
+   "sex": "F",
+   "birth_year": 1971,
+   "preferred_language": "es",
+   "phone": "(602) 555-0150",
+   "care_manager": "Farouk S.",
+   "risk_score": 2.79,
+   "open_gaps": [
+    "EED",
+    "CBP"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "outreach_consent": "granted",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-121336",
+   "first_name": "Beatriz",
+   "last_name": "Escobedo",
+   "sex": "M",
+   "birth_year": 1951,
+   "preferred_language": "es",
+   "phone": "(602) 555-0143",
+   "care_manager": "Farouk S.",
+   "risk_score": 0.96,
+   "open_gaps": [
+    "CBP",
+    "EED"
+   ],
+   "last_contact_at": "2026-09-05T23:53:00Z",
+   "last_contact_outcome": "voicemail",
+   "outreach_consent": "granted",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-809415",
+   "first_name": "Clifford",
+   "last_name": "Quinones",
+   "sex": "M",
+   "birth_year": 1957,
+   "preferred_language": "en",
+   "phone": "(602) 555-0150",
+   "care_manager": "Huang J.",
+   "risk_score": 2.07,
+   "open_gaps": [
+    "EED"
+   ],
+   "last_contact_at": "2026-12-07T23:39:00Z",
+   "last_contact_outcome": "no_answer",
+   "outreach_consent": "granted",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-048126",
+   "first_name": "Irene",
+   "last_name": "Brightman",
+   "sex": "F",
+   "birth_year": 1958,
+   "preferred_language": "en",
+   "phone": "(602) 555-0125",
+   "care_manager": "Ito M.",
+   "risk_score": 2.36,
+   "open_gaps": [
+    "CBP"
+   ],
+   "last_contact_at": "2026-12-14T12:03:00-05:00",
+   "last_contact_outcome": "voicemail",
+   "outreach_consent": "unknown",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-834486",
+   "first_name": "Malik",
+   "last_name": "Underhill",
+   "sex": "M",
+   "birth_year": 1977,
+   "preferred_language": "en",
+   "phone": "(602) 555-0118",
+   "care_manager": "Huang J.",
+   "risk_score": 3.27,
+   "open_gaps": [
+    "CBP"
+   ],
+   "last_contact_at": "2026-12-13T15:16:00Z",
+   "last_contact_outcome": "voicemail",
+   "outreach_consent": "granted",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-836881",
+   "first_name": "Malik",
+   "last_name": "Fairweather",
+   "sex": "F",
+   "birth_year": 1949,
+   "preferred_language": "en",
+   "phone": "(602) 555-0146",
+   "care_manager": "Huang J.",
+   "risk_score": 1.87,
+   "open_gaps": [
+    "CBP"
+   ],
+   "last_contact_at": "2026-11-03T14:33:00-06:00",
+   "last_contact_outcome": "voicemail",
+   "outreach_consent": "revoked",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-480367",
+   "first_name": "Leon",
+   "last_name": "Villarreal",
+   "sex": "F",
+   "birth_year": 1952,
+   "preferred_language": "es",
+   "phone": "(602) 555-0167",
+   "care_manager": "Farouk S.",
+   "risk_score": 3.83,
+   "open_gaps": [
+    "EED"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "outreach_consent": "revoked",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-225770",
+   "first_name": "Alejandro",
+   "last_name": "Cordova",
+   "sex": "M",
+   "birth_year": 1980,
+   "preferred_language": "en",
+   "phone": "(602) 555-0175",
+   "care_manager": "Ito M.",
+   "risk_score": 1.36,
+   "open_gaps": [
+    "EED",
+    "CBP"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "outreach_consent": "granted",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-715033",
+   "first_name": "Malik",
+   "last_name": "Underhill",
+   "sex": "F",
+   "birth_year": 1950,
+   "preferred_language": "es",
+   "phone": "(602) 555-0192",
+   "care_manager": "Alvarez R.",
+   "risk_score": 1.92,
+   "open_gaps": [
+    "CBP"
+   ],
+   "last_contact_at": "2026-10-02T15:50:00Z",
+   "last_contact_outcome": "reached",
+   "outreach_consent": "granted",
+   "enrollment_status": "active"
+  },
+  {
+   "member_id": "SYN-M-937615",
+   "first_name": "Kenji",
+   "last_name": "Dunmore",
+   "sex": "M",
+   "birth_year": 1953,
+   "preferred_language": "en",
+   "phone": "(602) 555-0118",
+   "care_manager": "Huang J.",
+   "risk_score": 1.43,
+   "open_gaps": [
+    "CBP",
+    "EED"
+   ],
+   "last_contact_at": "2026-11-10T21:12:00Z",
+   "last_contact_outcome": "no_answer",
+   "outreach_consent": "granted",
+   "enrollment_status": "active"
+  }
+ ]
+}
