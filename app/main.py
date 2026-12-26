@@ -1,3 +1,6 @@
+from app.api.members import router as members_router
+
+
 
 # from fastapi import FastAPI
 
@@ -38,7 +41,7 @@ app = FastAPI(
     description="Tenant-aware member ingestion and care management API",
     version="1.0.0",
 )
-
+app.include_router(members_router)
 
 @app.get("/")
 def root():
