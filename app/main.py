@@ -1,4 +1,5 @@
 from app.api.members import router as members_router
+from app.api.outreach import router as outreach_router
 
 
 
@@ -42,6 +43,8 @@ app = FastAPI(
     version="1.0.0",
 )
 app.include_router(members_router)
+
+app.include_router(outreach_router)
 
 @app.get("/")
 def root():
