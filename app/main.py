@@ -1,0 +1,65 @@
+
+# from fastapi import FastAPI
+
+# app = FastAPI(
+#     title="Sunfield Member Service",
+#     description="Tenant-aware member ingestion and care management API",
+#     version="1.0.0",
+# )
+
+
+# @app.get("/")
+# def root():
+#     return {
+#         "service": "Sunfield Member Service",
+#         "status": "running",
+#     }
+
+
+# @app.get("/healthz")
+# def health():
+#     return {"status": "healthy"}
+
+
+# @app.get("/readyz")
+# def readiness():
+#     return {"status": "ready"}
+
+
+
+from fastapi import FastAPI, Depends, HTTPException
+from sqlalchemy import text
+from sqlalchemy.orm import Session
+
+from app.database import get_db
+
+app = FastAPI(
+    title="Sunfield Member Service",
+    description="Tenant-aware member ingestion and care management API",
+    version="1.0.0",
+)
+
+
+@app.get("/")
+def root():
+    return {
+        "service": "Sunfield Member Service",
+        "status": "running",
+    }
+
+
+@app.get("/healthz")
+def health():
+    return {"status": "healthy"}
+
+
+@app.get("/readyz")
+def readiness(db: Session = Depends(get_db)):
+    try:
+        db.execute(text("SELECT 1"))
+        return {"status": "ready", "database": "connected"}
+    except Exception:
+        raise HTTPException(
+            status_code=503,
+            detail="Database unavailable",
+        )
