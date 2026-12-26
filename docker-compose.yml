@@ -1,4 +1,28 @@
 
+# services:
+#   db:
+#     image: postgres:16
+#     container_name: sunfield-postgres
+#     restart: unless-stopped
+#     environment:
+#       POSTGRES_DB: sunfield
+#       POSTGRES_USER: sunfield
+#       POSTGRES_PASSWORD: local_dev_password
+#     ports:
+#       - "5432:5432"
+#     volumes:
+#       - postgres_data:/var/lib/postgresql/data
+#     healthcheck:
+#       test: ["CMD-SHELL", "pg_isready -U sunfield -d sunfield"]
+#       interval: 5s
+#       timeout: 5s
+#       retries: 5
+
+# volumes:
+#   postgres_data:
+
+
+
 services:
   db:
     image: postgres:16
@@ -7,16 +31,41 @@ services:
     environment:
       POSTGRES_DB: sunfield
       POSTGRES_USER: sunfield
-      POSTGRES_PASSWORD: local_dev_password
-    ports:
-      - "5432:5432"
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U sunfield -d sunfield"]
       interval: 5s
       timeout: 5s
-      retries: 5
+      retries: 10
+
+  api:
+    build: .
+    container_name: sunfield-api
+    restart: unless-stopped
+    command: >
+      uvicorn app.main:app
+      --host 0.0.0.0
+      --port 8000
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  worker:
+    build: .
+    container_name: sunfield-worker
+    restart: unless-stopped
+    command: python -m app.worker
+    env_file:
+      - .env
+    depends_on:
+      db:
+        condition: service_healthy
 
 volumes:
   postgres_data:

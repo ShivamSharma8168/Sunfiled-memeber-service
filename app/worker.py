@@ -3,6 +3,7 @@ import time
 import logging
 from datetime import datetime, timezone
 
+from datetime import timedelta
 from app.database import SessionLocal
 from app.models import IngestionJob
 from app.services.ingestion import (
@@ -15,6 +16,34 @@ from app.services.claims import ingest_claims
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("sunfield.worker")
 
+
+
+def recover_stale_jobs():
+    db = SessionLocal()
+    try:
+        cutoff = now() - timedelta(minutes=10)
+
+        stale_jobs = db.query(IngestionJob).filter(
+            IngestionJob.status == "processing",
+            IngestionJob.started_at < cutoff,
+        ).all()
+
+        for job in stale_jobs:
+            job.status = "pending"
+            job.started_at = None
+            job.error = "Recovered after worker interruption"
+
+            db.commit()
+
+            if stale_jobs:
+                logger.info("Recovered stale ingestion jobs: %s", len(stale_jobs))
+
+    except Exception:
+        db.rollback()
+        logger.error("Stale job recovery failed")
+
+    finally:
+        db.close()
 
 def now():
     return datetime.now(timezone.utc)
